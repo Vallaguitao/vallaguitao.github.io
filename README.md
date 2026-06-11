@@ -10,11 +10,6 @@ Static portfolio for an AI-assisted frontend developer, built with plain HTML, C
 - `script.js` - small navigation and placeholder-link helpers
 - `images/` - project screenshots and optimized WebP assets
 
-## Publish Checklist
+## Publish Notes
 
-Before sharing with hiring managers, replace the placeholder links in the HTML with:
-
-- Resume PDF URL or `resume.pdf`
-- Live demo links for each project
-- GitHub repository links for each project
-- Email and LinkedIn links
+The portfolio links to `resume.pdf`, the three live GitHub Pages projects, their GitHub repositories, email, LinkedIn, and GitHub profile.
