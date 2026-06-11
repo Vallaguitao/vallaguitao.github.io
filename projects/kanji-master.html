@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Case study for Kanji Master, an AI-assisted Japanese vocabulary trainer with routing, progress tracking, and spaced repetition."
+    >
+    <title>Kanji Master | Valla Guitao</title>
+    <link rel="stylesheet" href="../styles.css">
+  </head>
+  <body>
+    <header class="site-header" data-elevate>
+      <a class="brand" href="../index.html" aria-label="Valla Guitao home">
+        <span class="brand-mark">VG</span>
+        <span>Valla Guitao</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#process">Process</a>
+        <a href="../index.html#skills">Skills</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="case-hero case-hero-dark" aria-labelledby="case-title">
+        <div class="case-hero-copy">
+          <a class="back-link" href="../index.html#projects">Back to projects</a>
+          <p class="eyebrow">Project 02 / Vocabulary trainer</p>
+          <h1 id="case-title">漢 漢字マスター - Kanji Reviewer</h1>
+          <p>
+            A full kanji and vocabulary trainer with multiple study modes, progress persistence,
+            and spaced repetition in a static single-page application.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#" data-placeholder-link="Add the live demo URL for Kanji Master">Live demo</a>
+            <a class="button button-secondary" href="#" data-placeholder-link="Add the GitHub repository URL for Kanji Master">Source code</a>
+          </div>
+        </div>
+        <figure class="case-hero-media">
+          <img
+            src="../images/optimized/kanji-master-dashboard.webp"
+            alt="Kanji Master dashboard with progress stats and study modes"
+            decoding="async"
+          >
+        </figure>
+      </section>
+
+      <section class="case-summary" aria-label="Project summary">
+        <div>
+          <span class="summary-label">Role</span>
+          <strong>AI-assisted frontend builder</strong>
+        </div>
+        <div>
+          <span class="summary-label">Stack</span>
+          <strong>HTML, CSS, JavaScript</strong>
+        </div>
+        <div>
+          <span class="summary-label">Focus</span>
+          <strong>SPA routing, review modes, persistent progress</strong>
+        </div>
+      </section>
+
+      <section class="case-content">
+        <article class="case-block">
+          <p class="section-kicker">Problem</p>
+          <h2>Kanji needed repetition, variety, and timing.</h2>
+          <p>
+            Kanji was the wall I kept hitting. Unlike a single grammar point, kanji requires repeated
+            exposure across meaning, reading, recognition, typing, and recall. One study mode was not
+            enough, so I built a tool that lets me practice from multiple angles.
+          </p>
+        </article>
+
+        <article class="case-block">
+          <p class="section-kicker">Solution</p>
+          <h2>Eight practice modes inside one browser app.</h2>
+          <p>
+            The app includes flashcards, multiple-choice quizzes, typing exercises, matching games,
+            a dedicated kanji mode, category browsing, a personal dashboard, and spaced repetition.
+            It supports a large vocabulary set and gives me different paths into the same learning goal.
+          </p>
+        </article>
+
+        <article class="case-block">
+          <p class="section-kicker">Technical decisions</p>
+          <h2>A native-feeling app built without a framework.</h2>
+          <ul class="case-list">
+            <li>Used hash-based routing so sections such as flashcards, quiz, typing, matching, kanji, and SRS load without full refreshes.</li>
+            <li>Persisted progress with browser storage so review stats carry across sessions.</li>
+            <li>Designed study modes as reusable interaction patterns around the same vocabulary data.</li>
+          </ul>
+        </article>
+
+        <article class="case-block">
+          <p class="section-kicker">AI-assisted workflow</p>
+          <h2>AI made the scope possible while I kept the learning model coherent.</h2>
+          <p>
+            I used AI to help scaffold interaction patterns, debug JavaScript state, and iterate on UI
+            sections. The decision-making stayed anchored in how I actually study: short review loops,
+            immediate feedback, and repeated exposure to words I am likely to forget.
+          </p>
+        </article>
+      </section>
+
+      <section class="section gallery-section" aria-labelledby="gallery-title">
+        <div class="section-heading">
+          <p class="section-kicker">Screens</p>
+          <h2 id="gallery-title">Multiple practice modes for the same vocabulary set.</h2>
+        </div>
+        <div class="image-gallery">
+          <img src="../images/optimized/kanji-master-flashcards.webp" alt="Kanji Master flashcard practice screen" loading="lazy" decoding="async">
+          <img src="../images/optimized/kanji-master-quiz.webp" alt="Kanji Master multiple-choice quiz screen" loading="lazy" decoding="async">
+          <img src="../images/optimized/kanji-master-typing.webp" alt="Kanji Master typing practice screen" loading="lazy" decoding="async">
+          <img src="../images/optimized/kanji-master-kanji-study.webp" alt="Kanji Master individual kanji study screen" loading="lazy" decoding="async">
+          <img src="../images/optimized/kanji-master-browse.webp" alt="Kanji Master category browser screen" loading="lazy" decoding="async">
+        </div>
+      </section>
+
+      <nav class="case-next" aria-label="Project navigation">
+        <a href="my-japanese-reviewers.html">Previous: My Japanese Reviewers</a>
+        <a href="bar-8am.html">Next: Bar 8 AM</a>
+      </nav>
+    </main>
+
+    <footer class="site-footer">
+      <p>Built with HTML, CSS, JavaScript, and AI-assisted iteration.</p>
+      <a href="../index.html#contact">Contact</a>
+    </footer>
+
+    <script src="../script.js"></script>
+  </body>
+</html>
