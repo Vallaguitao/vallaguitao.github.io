@@ -1,134 +1,105 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta
-      name="description"
-      content="Case study for Bar 8 AM, a bilingual Japanese-English digital menu built with static HTML, CSS, and JavaScript."
-    >
-    <title>Bar 8 AM | Val Laguitao</title>
-    <link rel="stylesheet" href="../styles.css">
-  </head>
-  <body>
-    <header class="site-header" data-elevate>
-      <a class="brand" href="../index.html" aria-label="Val Laguitao home">
-        <span class="brand-mark">VG</span>
-        <span>Val Laguitao</span>
-      </a>
-      <nav class="site-nav" aria-label="Primary navigation">
-        <a href="../index.html#projects">Projects</a>
-        <a href="../index.html#process">Process</a>
-        <a href="../index.html#skills">Skills</a>
-        <a href="../index.html#contact">Contact</a>
-      </nav>
-    </header>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bar 8 AM | Val Laguitao</title>
+  <meta name="description" content="How I designed and built the website of Bar 8 AM, a mixology bar in Saitama, Japan, in English and Japanese.">
+  <link rel="canonical" href="https://vallaguitao.github.io/projects/bar-8am.html">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://vallaguitao.github.io/projects/bar-8am.html">
+  <meta property="og:title" content="Bar 8 AM, by Val Laguitao">
+  <meta property="og:description" content="How I designed and built the website of Bar 8 AM, a mixology bar in Saitama, Japan, in English and Japanese.">
+  <meta property="og:image" content="https://vallaguitao.github.io/images/share-bar.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0b0a08">
+  <link rel="icon" href="../images/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="../fonts/shippori-mincho-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../clips.js" defer></script>
+</head>
+<body class="case bar">
+  <a class="skip" href="#main">Skip to the project</a>
+  <header class="case-top">
+    <a href="../index.html">Val Laguitao</a>
+    <a href="../index.html#bar">Back to the story</a>
+  </header>
 
-    <main>
-      <section class="case-hero case-hero-bar" aria-labelledby="case-title">
-        <div class="case-hero-copy">
-          <a class="back-link" href="../index.html#projects">Back to projects</a>
-          <p class="eyebrow">Project 03 / Bilingual digital menu</p>
-          <h1 id="case-title">Bar 8 AM - Bilingual Digital Menu</h1>
-          <p>
-            A responsive Japanese-English menu for a real bar near Omiya Station in Saitama,
-            designed to bridge the physical menu experience with the convenience of the web.
-          </p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="https://vallaguitao.github.io/Bar-8-AM/" target="_blank" rel="noopener">Live demo</a>
-            <a class="button button-secondary" href="https://github.com/Vallaguitao/Bar-8-AM" target="_blank" rel="noopener">Source code</a>
-          </div>
-        </div>
-        <figure class="case-hero-media">
-          <img
-            src="../images/optimized/bar-8am-bilingual.webp"
-            alt="Bar 8 AM website showing Japanese and English menu options"
-            decoding="async"
-          >
-        </figure>
-      </section>
+  <main id="main">
+    <section class="lead">
+      <h1>Bar 8 AM</h1>
+      <p>The website of a mixology bar five minutes from Omiya Station in Saitama, Japan.</p>
+      <p class="go"><a href="https://vallaguitao.github.io/Bar-8-AM/">Visit Bar 8 AM</a><a href="https://github.com/Vallaguitao/Bar-8-AM">See the code</a></p>
+      <dl>
+        <div><dt>For</dt><dd>Bar 8 AM, my godfather’s bar</dd></div>
+        <div><dt>My part</dt><dd>Idea, design and direction. The code is written with AI</dd></div>
+        <div><dt>Built with</dt><dd>HTML, CSS, JavaScript and Three.js for the 3D drink</dd></div>
+        <div><dt>Hosted on</dt><dd>GitHub Pages</dd></div>
+      </dl>
+    </section>
 
-      <section class="case-summary" aria-label="Project summary">
+    <figure class="clip wide swap">
+        <video muted loop playsinline controls preload="none" poster="../video/bar-menu-wide.webp" data-tall="../video/bar-menu-tall.webp" aria-label="browsing the Bar 8 AM menu and switching it to Japanese">
+          <source media="(max-width: 700px)" src="../video/bar-menu-tall.mp4" type="video/mp4">
+          <source src="../video/bar-menu-wide.mp4" type="video/mp4">
+        </video>
+      </figure>
+
+    <section class="who">
+      <h2>Who it’s for</h2>
+      <div>
+        <p>My godfather runs Bar 8 AM. He wanted guests to browse the menu online, and he did not want an ordering or payment system to look after.</p>
+        <p>That made the job clear: a menu that is easy to read in two languages, and a page that feels like the bar does at night.</p>
+      </div>
+    </section>
+
+    <section class="choices">
+      <h2>What I decided</h2>
+      <article class="choice">
         <div>
-          <span class="summary-label">Role</span>
-          <strong>Designer and AI-assisted frontend builder</strong>
+          <h3>Start with a drink</h3>
+          <p>The homepage follows one cocktail. A photo of the pour turns into a 3D glass, the Sidecar opens up to show its three ingredients, then it closes again, ready to serve. It all follows your scroll.</p>
         </div>
+        <img src="../images/shots/bar-pour.webp" alt="The Bar 8 AM homepage, with an orange cocktail being poured into a glass beside the words Meet the Sidecar" width="1920" height="1200" loading="lazy">
+      </article>
+      <article class="choice">
         <div>
-          <span class="summary-label">Stack</span>
-          <strong>HTML, CSS, JavaScript</strong>
+          <h3>Both languages, one tap</h3>
+          <p>Everything on the site can be read in English or Japanese, and it remembers your choice on the next page. Each drink keeps both of its names on the screen.</p>
         </div>
+        <img src="../images/shots/bar-menu-ja.webp" alt="The cocktail menu in Japanese, with a martini" width="1920" height="1200" loading="lazy">
+      </article>
+      <article class="choice">
         <div>
-          <span class="summary-label">Focus</span>
-          <strong>Bilingual UX, responsive menu, real venue use</strong>
+          <h3>The picture follows the list</h3>
+          <p>79 drinks and dishes would be a long page of photos. Instead, one picture stays in place and changes to the item you are reading, with its strength and its glass.</p>
         </div>
-      </section>
-
-      <section class="case-content">
-        <article class="case-block">
-          <p class="section-kicker">Problem</p>
-          <h2>A real bar needed a simple web menu without ordering complexity.</h2>
-          <p>
-            My godfather runs Bar 8 AM near Omiya Station and wanted a way for guests to browse
-            the menu online without turning the site into a full ordering or payment system. The
-            goal was direct: make the menu accessible, attractive, and easy to use in the bar.
-          </p>
-        </article>
-
-        <article class="case-block">
-          <p class="section-kicker">Solution</p>
-          <h2>A bilingual menu that feels appropriate to the venue.</h2>
-          <p>
-            I built a five-page static site covering cocktails, mocktails, wines, beers, and access
-            information. The design uses a dark bar atmosphere, warm gold accents, and Japanese
-            typography to set the mood while keeping the interface practical on mobile phones.
-          </p>
-        </article>
-
-        <article class="case-block">
-          <p class="section-kicker">Technical decisions</p>
-          <h2>Static pages, shared behavior, and language persistence.</h2>
-          <ul class="case-list">
-            <li>Created a Japanese-English language toggle for menu browsing.</li>
-            <li>Kept the experience responsive for guests using phones inside the venue.</li>
-            <li>Included an about and access page with operating-hours structure and Google Maps entry point.</li>
-          </ul>
-        </article>
-
-        <article class="case-block">
-          <p class="section-kicker">What is next</p>
-          <h2>Table-side order tracking without payments.</h2>
-          <p>
-            A future version could add lightweight table-side ordering and order tracking while
-            avoiding payment complexity. That would turn the menu from a browsing surface into
-            a simple operational tool for staff and guests.
-          </p>
-        </article>
-      </section>
-
-      <section class="section gallery-section" aria-labelledby="gallery-title">
-        <div class="section-heading">
-          <p class="section-kicker">Screens</p>
-          <h2 id="gallery-title">Menu browsing, mobile access, and venue information.</h2>
+        <img src="../images/shots/bar-menu.webp" alt="The cocktail menu in English, with a tequila buck" width="1920" height="1200" loading="lazy">
+      </article>
+      <article class="choice">
+        <div>
+          <h3>Help people find the door</h3>
+          <p>The last screen has the opening hours, the address, a map and four walking steps from the station’s East Exit.</p>
         </div>
-        <div class="image-gallery">
-          <img src="../images/optimized/bar-8am-cocktails.webp" alt="Bar 8 AM cocktails menu with cards and search filters" loading="lazy" decoding="async">
-          <img src="../images/optimized/bar-8am-mobile-menu.webp" alt="Mobile menu view for Bar 8 AM" loading="lazy" decoding="async">
-          <img src="../images/optimized/bar-8am-mobile-info.webp" alt="Mobile information page for Bar 8 AM" loading="lazy" decoding="async">
-          <img src="../images/optimized/bar-8am-store-info.webp" alt="Bar 8 AM store information section" loading="lazy" decoding="async">
-        </div>
-      </section>
+        <img src="../images/shots/bar-find.webp" alt="The Find us section with a map, opening hours and walking directions" width="1920" height="1200" loading="lazy">
+      </article>
+    </section>
 
-      <nav class="case-next" aria-label="Project navigation">
-        <a href="kanji-master.html">Previous: Kanji Master</a>
-        <a href="../index.html#projects">All projects</a>
-      </nav>
-    </main>
+    <section class="phones">
+      <h2>On a phone</h2>
+      <ul>
+        <li><img src="../images/shots/bar-phone-home.webp" alt="Bar 8 AM homepage on a phone" width="720" height="1558" loading="lazy"></li>
+        <li><img src="../images/shots/bar-phone-pour.webp" alt="The cocktail being poured, on a phone" width="720" height="1558" loading="lazy"></li>
+        <li><img src="../images/shots/bar-phone-menu.webp" alt="The cocktail menu on a phone" width="720" height="1558" loading="lazy"></li>
+      </ul>
+    </section>
+  </main>
 
-    <footer class="site-footer">
-      <p>Built with HTML, CSS, JavaScript, and AI-assisted iteration.</p>
-      <a href="../index.html#contact">Contact</a>
-    </footer>
-
-    <script src="../script.js"></script>
-  </body>
+  <footer class="onward">
+    <a href="kanji-master.html">Next: Kanji Reviewer</a>
+    <a href="mailto:vallaguitao123@gmail.com">vallaguitao123@gmail.com</a>
+  </footer>
+</body>
 </html>

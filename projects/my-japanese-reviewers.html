@@ -1,134 +1,119 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta
-      name="description"
-      content="Case study for My Japanese Reviewers, an AI-assisted JLPT and JFT exam prep dashboard built with HTML, CSS, and JavaScript."
-    >
-    <title>My Japanese Reviewers | Val Laguitao</title>
-    <link rel="stylesheet" href="../styles.css">
-  </head>
-  <body>
-    <header class="site-header" data-elevate>
-      <a class="brand" href="../index.html" aria-label="Val Laguitao home">
-        <span class="brand-mark">VG</span>
-        <span>Val Laguitao</span>
-      </a>
-      <nav class="site-nav" aria-label="Primary navigation">
-        <a href="../index.html#projects">Projects</a>
-        <a href="../index.html#process">Process</a>
-        <a href="../index.html#skills">Skills</a>
-        <a href="../index.html#contact">Contact</a>
-      </nav>
-    </header>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Japanese Reviewers | Val Laguitao</title>
+  <meta name="description" content="How I designed and built My Japanese Reviewers, a study website for JLPT N5, N4 and JFT-Basic with 293 audio lessons.">
+  <link rel="canonical" href="https://vallaguitao.github.io/projects/my-japanese-reviewers.html">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://vallaguitao.github.io/projects/my-japanese-reviewers.html">
+  <meta property="og:title" content="My Japanese Reviewers, by Val Laguitao">
+  <meta property="og:description" content="How I designed and built My Japanese Reviewers, a study website for JLPT N5, N4 and JFT-Basic with 293 audio lessons.">
+  <meta property="og:image" content="https://vallaguitao.github.io/images/share-mjr.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#fbf4e8">
+  <link rel="icon" href="../images/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="../fonts/shippori-mincho-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../clips.js" defer></script>
+</head>
+<body class="case mjr">
+  <a class="skip" href="#main">Skip to the project</a>
+  <header class="case-top">
+    <a href="../index.html">Val Laguitao</a>
+    <a href="../index.html#reviewers">Back to the story</a>
+  </header>
 
-    <main>
-      <section class="case-hero case-hero-light" aria-labelledby="case-title">
-        <div class="case-hero-copy">
-          <a class="back-link" href="../index.html#projects">Back to projects</a>
-          <p class="eyebrow">Project 01 / Exam prep dashboard</p>
-          <h1 id="case-title">My Japanese Reviewers</h1>
-          <p>
-            A personal JLPT and JFT study dashboard that brings lessons, vocabulary, grammar,
-            kanji drills, mock exams, and quizzes into one focused study system.
-          </p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="https://vallaguitao.github.io/My-Japanese-Reviewers/" target="_blank" rel="noopener">Live demo</a>
-            <a class="button button-secondary" href="https://github.com/Vallaguitao/My-Japanese-Reviewers" target="_blank" rel="noopener">Source code</a>
-          </div>
-        </div>
-        <figure class="case-hero-media">
-          <img
-            src="../images/optimized/japanese-reviewers-dashboard.webp"
-            alt="My Japanese Reviewers dashboard with practice cards and resource statistics"
-            decoding="async"
-          >
-        </figure>
-      </section>
+  <main id="main">
+    <section class="lead">
+      <h1>My Japanese Reviewers</h1>
+      <p>A study website for people preparing for JLPT N5, JLPT N4 and JFT-Basic.</p>
+      <p class="go"><a href="https://myjapanesereviewers.com/">Visit myjapanesereviewers.com</a></p>
+      <dl>
+        <div><dt>For</dt><dd>Beginners in Japanese, mostly in the Philippines</dd></div>
+        <div><dt>My part</dt><dd>Idea, lessons, design and direction. The code is written with AI</dd></div>
+        <div><dt>Built with</dt><dd>HTML, CSS, JavaScript and Supabase</dd></div>
+        <div><dt>Hosted on</dt><dd>Cloudflare</dd></div>
+      </dl>
+    </section>
 
-      <section class="case-summary" aria-label="Project summary">
+    <figure class="clip wide swap">
+        <video muted loop playsinline controls preload="none" poster="../video/mjr-lesson-wide.webp" data-tall="../video/mjr-checkpoint-tall.webp" aria-label="opening the first grammar lesson and answering its question">
+          <source media="(max-width: 700px)" src="../video/mjr-checkpoint-tall.mp4" type="video/mp4">
+          <source src="../video/mjr-lesson-wide.mp4" type="video/mp4">
+        </video>
+      </figure>
+
+    <section class="who">
+      <h2>Who it’s for</h2>
+      <div>
+        <p>I was teaching Japanese to complete beginners, and their tests were on pen and paper. I made web quizzes they could use between classes.</p>
+        <p>It kept growing. Today it has 293 grammar lessons with audio, 16 checkpoint tests of 40 questions, a 60-minute JFT-Basic mock test and two workshops, and anyone can use it.</p>
+      </div>
+    </section>
+
+    <section class="choices">
+      <h2>What I decided</h2>
+      <article class="choice">
         <div>
-          <span class="summary-label">Role</span>
-          <strong>AI-assisted frontend builder</strong>
+          <h3>No romaji, from the first lesson</h3>
+          <p>Everything is written in real Japanese. Small readings sit above the kanji, and you can switch them off when you’re ready to test yourself.</p>
+        </div>
+        <img src="../images/shots/mjr-home.webp" alt="The My Japanese Reviewers homepage with a sentence, its reading and its pattern" width="1920" height="1200" loading="lazy">
+      </article>
+      <article class="choice">
+        <div>
+          <h3>Show how the sentence is built</h3>
+          <p>Every grammar point breaks into coloured parts, so you can see what each piece does. Then you try it before you read the long explanation.</p>
+        </div>
+        <img src="../images/shots/mjr-lesson.webp" alt="The first N5 grammar lesson, with a question to try" width="1920" height="1200" loading="lazy">
+      </article>
+      <article class="choice">
+        <div>
+          <h3>Test everything the exam tests</h3>
+          <p>A checkpoint covers vocabulary and kanji, grammar, listening and reading. Listening clips play only twice.</p>
+        </div>
+        <img src="../images/shots/mjr-checkpoint.webp" alt="Checkpoint 1, with four parts and forty questions" width="1920" height="1200" loading="lazy">
+      </article>
+      <article class="choice">
+        <div>
+          <h3>Let people try before they pay</h3>
+          <p>All 144 lessons for JLPT N5 are free, with no sign-in. The rest opens for ₱149 for 30 days. It’s paid once, by GCash, Maya or InstaPay, and it never renews by itself.</p>
+        </div>
+        <img src="../images/shots/mjr-pricing.webp" alt="The free plan beside the 30-day Pro plan at 149 pesos" width="1920" height="1200" loading="lazy">
+      </article>
+      <div class="notes">
+        <div>
+          <h3>Paid lessons stay protected</h3>
+          <p>People sign in with Google, and the database checks who may open a paid lesson. Hiding a button is never the only lock.</p>
         </div>
         <div>
-          <span class="summary-label">Stack</span>
-          <strong>HTML, CSS, JavaScript</strong>
+          <h3>Real rules in plain words</h3>
+          <p>Because people pay, the site has clear terms, a privacy policy and a refund policy.</p>
         </div>
-        <div>
-          <span class="summary-label">Focus</span>
-          <strong>Study flow, catalog UX, active recall</strong>
-        </div>
-      </section>
+      </div>
+    </section>
 
-      <section class="case-content">
-        <article class="case-block">
-          <p class="section-kicker">Problem</p>
-          <h2>Scattered study materials were slowing down exam preparation.</h2>
-          <p>
-            Japanese exam prep can turn into a maze of notes, bookmarks, PDFs, vocabulary lists,
-            grammar references, and mock exams. I needed one place where I could quickly choose
-            what to study and move from weak-point discovery into targeted practice.
-          </p>
-        </article>
+    <section class="phones">
+      <h2>On a phone</h2>
+      <ul>
+        <li><img src="../images/shots/mjr-phone-home.webp" alt="The My Japanese Reviewers homepage on a phone" width="720" height="1558" loading="lazy"></li>
+        <li><img src="../images/shots/mjr-phone-lesson.webp" alt="A grammar lesson on a phone" width="720" height="1558" loading="lazy"></li>
+        <li><figure class="clip tall">
+          <video muted loop playsinline controls preload="none" poster="../video/mjr-checkpoint-tall.webp" aria-label="answering a checkpoint test on a phone">
+            <source src="../video/mjr-checkpoint-tall.mp4" type="video/mp4">
+          </video>
+        </figure></li>
+      </ul>
+    </section>
+  </main>
 
-        <article class="case-block">
-          <p class="section-kicker">Solution</p>
-          <h2>A workflow-first dashboard: Diagnose, Drill, Review, Retest.</h2>
-          <p>
-            The project is organized around action instead of passive reading. I can take a mock exam,
-            identify a weak point, drill that topic in isolation, revisit the source lesson, then retest
-            under exam pressure. The dashboard supports both JLPT and JFT preparation and covers N5 and
-            N4 material.
-          </p>
-        </article>
-
-        <article class="case-block">
-          <p class="section-kicker">Technical decisions</p>
-          <h2>Plain frontend code, fast navigation, and compact filtering.</h2>
-          <ul class="case-list">
-            <li>Structured the site as a static GitHub Pages resource hub with category-based navigation.</li>
-            <li>Built a searchable compact directory so resources can be filtered by category, course, and lesson number.</li>
-            <li>Kept the interface practical and repeatable because this is a tool I use while studying toward N3.</li>
-          </ul>
-        </article>
-
-        <article class="case-block">
-          <p class="section-kicker">AI-assisted workflow</p>
-          <h2>AI helped with implementation speed, but the product loop came from real studying.</h2>
-          <p>
-            I used AI to accelerate layout exploration, JavaScript behavior, content organization, and
-            refactoring. The direction came from actual study friction: which resources I needed most,
-            which workflows helped active recall, and which navigation patterns made weekly use easier.
-          </p>
-        </article>
-      </section>
-
-      <section class="section gallery-section" aria-labelledby="gallery-title">
-        <div class="section-heading">
-          <p class="section-kicker">Screens</p>
-          <h2 id="gallery-title">Resource discovery and mobile study access.</h2>
-        </div>
-        <div class="image-gallery">
-          <img src="../images/optimized/japanese-reviewers-resources.webp" alt="All resources directory for Japanese study materials" loading="lazy" decoding="async">
-          <img src="../images/optimized/japanese-reviewers-lesson-finder.webp" alt="Lesson finder interface for direct course navigation" loading="lazy" decoding="async">
-          <img src="../images/optimized/japanese-reviewers-mobile.webp" alt="Mobile version of the Japanese reviewers dashboard" loading="lazy" decoding="async">
-        </div>
-      </section>
-
-      <nav class="case-next" aria-label="Project navigation">
-        <a href="../index.html#projects">All projects</a>
-        <a href="kanji-master.html">Next: Kanji Master</a>
-      </nav>
-    </main>
-
-    <footer class="site-footer">
-      <p>Built with HTML, CSS, JavaScript, and AI-assisted iteration.</p>
-      <a href="../index.html#contact">Contact</a>
-    </footer>
-
-    <script src="../script.js"></script>
-  </body>
+  <footer class="onward">
+    <a href="bar-8am.html">Next: Bar 8 AM</a>
+    <a href="mailto:vallaguitao123@gmail.com">vallaguitao123@gmail.com</a>
+  </footer>
+</body>
 </html>

@@ -1,254 +1,289 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta
-      name="description"
-      content="Portfolio of Val Laguitao, an AI-assisted frontend developer building static HTML, CSS, and JavaScript products."
-    >
-    <title>Val Laguitao | AI-Assisted Frontend Developer</title>
-    <link rel="preload" href="images/optimized/japanese-reviewers-dashboard.webp" as="image">
-    <link rel="stylesheet" href="styles.css">
-  </head>
-  <body>
-    <header class="site-header" data-elevate>
-      <a class="brand" href="index.html" aria-label="Val Laguitao home">
-        <span class="brand-mark">VG</span>
-        <span>Val Laguitao</span>
-      </a>
-      <nav class="site-nav" aria-label="Primary navigation">
-        <a href="#projects">Projects</a>
-        <a href="#process">Process</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </header>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Val Laguitao</title>
+  <meta name="description" content="Val Laguitao designs and builds websites and teaches Japanese. See Bar 8 AM, Kanji Reviewer and My Japanese Reviewers, from one night to the next morning.">
+  <link rel="canonical" href="https://vallaguitao.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://vallaguitao.github.io/">
+  <meta property="og:title" content="Val Laguitao: I build for the people in front of me">
+  <meta property="og:description" content="I design and build websites, and I teach Japanese. Three live projects, told from one night to the next morning.">
+  <meta property="og:image" content="https://vallaguitao.github.io/images/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A quiet Japanese street at night with one bar window lit, and the words: I build for the people in front of me.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0b0c1c">
+  <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/shippori-mincho-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="images/scene/street-near.webp" as="image">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="story.css">
+  <!-- The moving version is used only when the visitor has not asked for less motion. Without this class the page is a calm, normal document. -->
+  <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion');</script>
+  <script src="clips.js" defer></script>
+  <script src="story.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#about">Skip the story</a>
 
-    <main>
-      <section class="hero hero-home" aria-labelledby="hero-title">
-        <div class="hero-overlay"></div>
-        <div class="hero-content">
-          <p class="eyebrow">AI-assisted frontend developer</p>
-          <h1 id="hero-title">AI-assisted static web products, built with plain JavaScript.</h1>
-          <p class="hero-copy">
-            I use AI to move faster, then rely on product judgment to turn real problems into
-            shipped browser tools for Japanese study and bilingual menu browsing.
-          </p>
-          <div class="hero-actions" aria-label="Primary actions">
-            <a class="button button-primary" href="#projects">View projects</a>
-            <a class="button button-secondary" href="resume.pdf" target="_blank" rel="noopener">Resume PDF</a>
+  <!-- The sky behind everything: night, first light, mist, sunrise, day -->
+  <div class="sky" aria-hidden="true">
+    <div class="tone t1"></div><div class="tone t2"></div><div class="tone t3"></div><div class="tone t4"></div><div class="tone t5"></div>
+    <div class="stars"></div>
+    <div class="sun"></div>
+    <div class="hill far"></div><div class="hill mid"></div><div class="hill near"></div>
+  </div>
+
+  <main>
+    <section class="night" id="top">
+      <span class="pin" id="bar"></span>
+      <div class="stage">
+        <div class="street" aria-hidden="true">
+          <img class="far" src="images/scene/street-far.webp" alt="" width="2400" height="1350">
+          <div class="mid">
+            <img src="images/scene/street-mid.webp" alt="" width="2400" height="1350">
+            <img class="train" src="images/scene/train.webp" alt="" width="1560" height="100">
+          </div>
+          <img class="near" src="images/scene/street-near.webp" alt="" width="2400" height="1350">
+          <img class="front" src="images/scene/street-front.webp" alt="" width="2400" height="1350">
+        </div>
+
+        <canvas class="pour" width="1280" height="800" aria-hidden="true"></canvas>
+
+        <div class="hero">
+          <header>
+            <a href="#top">Val Laguitao</a>
+            <nav aria-label="Main">
+              <a href="#bar">Work</a>
+              <a href="#about">About</a>
+              <a href="#contact">Contact</a>
+              <a href="resume.pdf">Resume</a>
+            </nav>
+          </header>
+          <div class="hello">
+            <h1>I build for the people in&nbsp;front&nbsp;of&nbsp;me.</h1>
+            <p lang="ja">目の前の人のために、つくる。</p>
+            <p>I’m Val Laguitao. I design and build websites, and I teach Japanese.</p>
+          </div>
+          <ul class="works">
+            <li><a href="#bar"><span>11 PM</span><b>Bar 8 AM</b><i>A bar in Saitama</i></a></li>
+            <li><a href="#kanji"><span>5 AM</span><b>Kanji Reviewer</b><i>A study tool</i></a></li>
+            <li><a href="#reviewers"><span>8 AM</span><b>My Japanese Reviewers</b><i>A study website</i></a></li>
+          </ul>
+        </div>
+
+        <div class="told">
+          <div data-in="0" data-out="0.17">
+            <h2>Bar 8 AM</h2>
+            <p>A mixology bar five minutes from Omiya Station, in Saitama, Japan.</p>
+          </div>
+          <div data-in="0.22" data-out="0.43">
+            <p class="line">My godfather runs it.</p>
+            <p>He wanted guests to read the menu on their own phones, with no ordering and no payments to look after.</p>
+          </div>
+          <div data-in="0.49" data-out="0.71">
+            <p class="line">So the website serves a drink first.</p>
+            <p>The homepage pours a Sidecar as you scroll, then opens it up to show what’s inside.</p>
+          </div>
+          <div data-in="0.79" data-out="1">
+            <p class="line">Then it hands you the menu.</p>
+            <p>In English, or in Japanese.</p>
           </div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <section class="proof-band" aria-label="Portfolio proof points">
-        <div class="proof-item">
-          <strong>3</strong>
-          <span>AI-assisted shipped projects</span>
-        </div>
-        <div class="proof-item">
-          <strong>900+</strong>
-          <span>Japanese study items across tools</span>
-        </div>
-        <div class="proof-item">
-          <strong>100%</strong>
-          <span>Static HTML, CSS, and JavaScript</span>
-        </div>
-        <div class="proof-item">
-          <strong>1</strong>
-          <span>Real client-facing bar menu</span>
-        </div>
-      </section>
-
-      <section class="section intro-section" aria-labelledby="intro-title">
-        <div class="section-kicker">Portfolio focus</div>
-        <div class="intro-grid">
-          <div>
-            <h2 id="intro-title">AI helped me move faster. Product judgment made the work useful.</h2>
-          </div>
-          <div class="copy-stack">
-            <p>
-              I use AI as a build partner for frontend implementation, content shaping, and iteration.
-              The important part is the direction I bring: defining the problem, designing the workflow,
-              testing the interaction, and deciding what belongs in the product.
-            </p>
-            <p>
-              Every project here is deployable on GitHub Pages and intentionally simple at the stack level.
-              No framework is hiding the work: the interaction patterns, routing, state, and responsive UI
-              are handled with browser-native HTML, CSS, and JavaScript.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section class="section project-section" id="projects" aria-labelledby="projects-title">
-        <div class="section-heading">
-          <p class="section-kicker">Selected work</p>
-          <h2 id="projects-title">Three products built around real use cases.</h2>
-        </div>
-
-        <div class="project-list">
-          <article class="project-card">
-            <a class="project-image-link" href="projects/my-japanese-reviewers.html" aria-label="Read My Japanese Reviewers case study">
-              <img
-                src="images/optimized/japanese-reviewers-dashboard.webp"
-                alt="My Japanese Reviewers dashboard with study resources and lesson finder"
-                loading="lazy"
-                decoding="async"
-              >
-            </a>
-            <div class="project-body">
-              <div class="project-meta">
-                <span>Exam prep dashboard</span>
-                <span>HTML/CSS/JS</span>
-              </div>
-              <h3>My Japanese Reviewers</h3>
-              <p>
-                A personal JLPT and JFT study hub that organizes lessons, vocabulary, grammar,
-                kanji drills, mock exams, and quizzes into one active recall workflow.
-              </p>
-              <ul class="feature-list" aria-label="Highlights">
-                <li>Diagnose, Drill, Review, Retest study flow</li>
-                <li>N5 and N4 resource coverage with compact filtering</li>
-                <li>Built for weekly personal use while studying toward N3</li>
-              </ul>
-              <div class="card-actions">
-                <a class="text-link" href="projects/my-japanese-reviewers.html">Read case study</a>
-                <a class="text-link muted-link" href="https://vallaguitao.github.io/My-Japanese-Reviewers/" target="_blank" rel="noopener">Live demo</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <a class="project-image-link" href="projects/kanji-master.html" aria-label="Read Kanji Master case study">
-              <img
-                src="images/optimized/kanji-master-dashboard.webp"
-                alt="Kanji Master dashboard showing study modes and progress tracking"
-                loading="lazy"
-                decoding="async"
-              >
-            </a>
-            <div class="project-body">
-              <div class="project-meta">
-                <span>Vocabulary trainer</span>
-                <span>SPA routing</span>
-              </div>
-              <h3>漢 漢字マスター - Kanji Reviewer</h3>
-              <p>
-                A kanji and vocabulary trainer with flashcards, quizzes, typing, matching,
-                category browsing, dashboard stats, and spaced repetition.
-              </p>
-              <ul class="feature-list" aria-label="Highlights">
-                <li>900-word vocabulary set with multiple practice modes</li>
-                <li>Hash-based routing for a native-app feel</li>
-                <li>Persistent progress tracking across sessions</li>
-              </ul>
-              <div class="card-actions">
-                <a class="text-link" href="projects/kanji-master.html">Read case study</a>
-                <a class="text-link muted-link" href="https://vallaguitao.github.io/N5-Vocabulary/" target="_blank" rel="noopener">Live demo</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <a class="project-image-link" href="projects/bar-8am.html" aria-label="Read Bar 8 AM case study">
-              <img
-                src="images/optimized/bar-8am-cocktails.webp"
-                alt="Bar 8 AM cocktail menu page with dark theme and menu cards"
-                loading="lazy"
-                decoding="async"
-              >
-            </a>
-            <div class="project-body">
-              <div class="project-meta">
-                <span>Bilingual menu</span>
-                <span>Real venue</span>
-              </div>
-              <h3>Bar 8 AM - Bilingual Digital Menu</h3>
-              <p>
-                A responsive Japanese-English digital menu for a real bar near Omiya Station,
-                designed to make the physical menu experience easier to browse online.
-              </p>
-              <ul class="feature-list" aria-label="Highlights">
-                <li>Japanese and English language toggle</li>
-                <li>Five-page menu structure with access information</li>
-                <li>Designed for guests already holding a phone at the bar</li>
-              </ul>
-              <div class="card-actions">
-                <a class="text-link" href="projects/bar-8am.html">Read case study</a>
-                <a class="text-link muted-link" href="https://vallaguitao.github.io/Bar-8-AM/" target="_blank" rel="noopener">Live demo</a>
-              </div>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="section process-section" id="process" aria-labelledby="process-title">
-        <div class="section-heading">
-          <p class="section-kicker">How I work with AI</p>
-          <h2 id="process-title">I treat AI as acceleration, not autopilot.</h2>
-        </div>
-        <div class="process-grid">
-          <article class="process-step">
-            <span>01</span>
-            <h3>Define the use case</h3>
-            <p>Start with a real workflow: exam prep, memorization, bilingual browsing, or customer access.</p>
-          </article>
-          <article class="process-step">
-            <span>02</span>
-            <h3>Shape the interface</h3>
-            <p>Turn scattered needs into navigable sections, compact controls, and clear user actions.</p>
-          </article>
-          <article class="process-step">
-            <span>03</span>
-            <h3>Build in static layers</h3>
-            <p>Use HTML for structure, CSS for responsive systems, and JavaScript for state, routing, and filters.</p>
-          </article>
-          <article class="process-step">
-            <span>04</span>
-            <h3>Iterate from use</h3>
-            <p>Refine based on friction: confusing navigation, missing utility, repetitive study flow, or mobile layout.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section skills-section" id="skills" aria-labelledby="skills-title">
-        <div class="section-heading">
-          <p class="section-kicker">Frontend strengths</p>
-          <h2 id="skills-title">Practical static frontend skills.</h2>
-        </div>
-        <div class="skill-grid">
-          <div class="skill-pill">Semantic HTML</div>
-          <div class="skill-pill">Responsive CSS</div>
-          <div class="skill-pill">Vanilla JavaScript</div>
-          <div class="skill-pill">Hash-based routing</div>
-          <div class="skill-pill">LocalStorage state</div>
-          <div class="skill-pill">Search and filtering</div>
-          <div class="skill-pill">Bilingual UI</div>
-          <div class="skill-pill">GitHub Pages deployment</div>
-          <div class="skill-pill">AI-assisted iteration</div>
-        </div>
-      </section>
-
-      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+    <section class="film bar" aria-label="Bar 8 AM, the menu">
+      <figure class="clip swap">
+        <video muted loop playsinline controls preload="none" poster="video/bar-menu-wide.webp" data-tall="video/bar-menu-tall.webp" aria-label="browsing the Bar 8 AM menu and switching it to Japanese">
+          <source media="(max-width: 700px)" src="video/bar-menu-tall.mp4" type="video/mp4">
+          <source src="video/bar-menu-wide.mp4" type="video/mp4">
+        </video>
+      </figure>
+      <div class="words">
+        <h3>79 drinks and dishes, each with its own picture</h3>
         <div>
-          <p class="section-kicker">Contact</p>
-          <h2 id="contact-title">Looking for frontend roles where I can build useful products quickly.</h2>
+          <p>As you scroll, the picture changes to the drink you’re reading, with its strength and its glass. One tap turns the whole site from English to Japanese.</p>
+          <p class="go"><a href="projects/bar-8am.html">How I made it</a><a href="https://vallaguitao.github.io/Bar-8-AM/">Visit Bar 8 AM</a></p>
         </div>
-        <div class="contact-actions">
-          <a class="button button-primary" href="mailto:vallaguitao123@gmail.com">Email me</a>
-          <a class="button button-secondary" href="https://github.com/Vallaguitao" target="_blank" rel="noopener">GitHub</a>
-          <a class="button button-secondary" href="https://www.linkedin.com/in/gyrhyk-val-laguitao-412800298/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+
+    <div class="dawn" aria-hidden="true"></div>
+
+    <section class="ink" id="kanji">
+      <div class="stage">
+        <div class="told">
+          <h2>Kanji Reviewer</h2>
+          <p class="line">Kanji was the wall I kept hitting.</p>
+          <p>Reading a character once is easy. Remembering how to read it, write it and use it is not. So I built a tool that comes at every word from more than one side.</p>
         </div>
-      </section>
-    </main>
+        <figure class="asa">
+          <svg viewBox="0 0 1024 1024" role="img" aria-label="The kanji 朝, which means morning">
+            <defs>
+              <clipPath id="k0"><path d="M 372 657 Q 501 688 503 690 Q 510 697 507 705 Q 500 715 474 722 Q 447 728 383 704 L 326 688 Q 274 676 216 670 Q 182 664 207 649 Q 241 631 307 643 Q 313 644 321 645 L 372 657 Z"/></clipPath>
+              <clipPath id="k1"><path d="M 349 564 Q 361 612 372 657 L 383 704 Q 383 735 413 796 Q 417 806 401 823 Q 371 845 349 853 Q 334 857 326 851 Q 317 845 323 830 Q 336 805 335 788 Q 332 740 326 688 L 321 645 Q 315 602 307 556 C 302 526 342 535 349 564 Z"/></clipPath>
+              <clipPath id="k2"><path d="M 212 535 Q 200 541 172 544 Q 160 548 157 542 Q 150 536 159 520 Q 189 459 207 361 Q 211 331 228 311 Q 246 289 251 305 Q 255 317 254 334 L 253 355 Q 247 388 241 420 L 237 442 Q 228 488 227 507 C 225 530 225 530 212 535 Z"/></clipPath>
+              <clipPath id="k3"><path d="M 406 351 Q 419 332 433 326 Q 443 319 457 338 Q 469 357 495 467 Q 502 495 524 519 Q 536 529 525 543 Q 512 558 472 582 Q 457 588 389 573 Q 382 573 349 564 L 307 556 Q 289 556 212 535 C 183 527 198 499 227 507 Q 290 526 403 544 Q 428 548 437 540 Q 447 527 446 515 Q 425 392 409 382 C 396 363 396 363 406 351 Z"/></clipPath>
+              <clipPath id="k4"><path d="M 241 420 Q 247 419 256 420 Q 325 433 376 441 Q 398 445 389 457 Q 379 470 355 474 Q 321 477 237 442 C 209 431 211 423 241 420 Z"/></clipPath>
+              <clipPath id="k5"><path d="M 336 342 Q 373 349 406 351 C 436 353 439 377 409 382 Q 391 386 363 379 Q 305 366 253 355 C 224 349 224 332 254 334 L 304 338 L 336 342 Z"/></clipPath>
+              <clipPath id="k6"><path d="M 360 209 Q 420 222 492 230 Q 508 231 509 240 Q 510 253 492 263 Q 464 276 441 270 Q 398 261 362 252 L 310 241 Q 148 211 74 204 Q 61 203 57 194 Q 54 184 69 172 Q 106 147 165 160 Q 246 184 308 199 L 360 209 Z"/></clipPath>
+              <clipPath id="k7"><path d="M 308 199 Q 301 115 294 99 Q 281 45 328 -4 Q 329 -4 331 -6 Q 341 -7 347 4 Q 360 34 358 62 Q 358 141 360 209 L 362 252 Q 366 318 364 320 Q 348 335 336 342 C 311 359 294 366 304 338 Q 313 329 310 241 L 308 199 Z"/></clipPath>
+              <clipPath id="k8"><path d="M 634 355 Q 634 359 635 362 Q 642 414 645 479 L 646 511 Q 649 632 652 649 C 654 676 654 676 644 681 Q 641 684 638 685 Q 592 707 577 704 Q 558 700 574 679 Q 610 622 594 398 Q 590 307 544 199 Q 516 124 406 14 Q 393 1 390 -5 Q 389 -12 400 -11 Q 443 -7 523 83 Q 605 179 629 325 L 634 355 Z"/></clipPath>
+              <clipPath id="k9"><path d="M 652 649 Q 688 658 765 679 Q 784 686 791 675 Q 806 632 807 341 Q 807 109 791 82 Q 785 76 766 81 Q 735 88 704 98 Q 683 105 684 95 Q 745 41 781 1 Q 794 -20 811 -25 Q 821 -29 829 -18 Q 872 31 871 90 Q 850 477 860 619 Q 863 647 871 663 Q 884 682 871 694 Q 849 713 810 728 Q 786 737 738 708 Q 690 690 644 681 C 615 674 623 642 652 649 Z"/></clipPath>
+              <clipPath id="k10"><path d="M 645 479 Q 708 488 754 492 Q 778 496 769 508 Q 759 523 733 528 Q 691 534 646 511 C 619 498 615 475 645 479 Z"/></clipPath>
+              <clipPath id="k11"><path d="M 629 325 Q 635 325 639 325 Q 703 329 752 331 Q 777 334 769 348 Q 759 364 732 370 Q 698 376 634 355 C 605 346 599 325 629 325 Z"/></clipPath>
+            </defs>
+            <g transform="translate(0 900) scale(1 -1)">
+              <path clip-path="url(#k0)" d="M209 661 L264 657 L381 679 L435 697 L498 699"/>
+              <path clip-path="url(#k1)" d="M336 839 L355 823 L372 797 L332 582 L313 563"/>
+              <path clip-path="url(#k2)" d="M166 534 L193 512 L199 500 L240 310"/>
+              <path clip-path="url(#k3)" d="M224 532 L240 526 L402 562 L439 563 L464 553 L483 530 L437 366 L439 343"/>
+              <path clip-path="url(#k4)" d="M249 427 L254 435 L332 454 L380 451"/>
+              <path clip-path="url(#k5)" d="M260 340 L265 346 L384 365 L402 375"/>
+              <path clip-path="url(#k6)" d="M68 190 L138 183 L439 247 L497 243"/>
+              <path clip-path="url(#k7)" d="M309 338 L331 320 L338 302 L324 76 L334 2"/>
+              <path clip-path="url(#k8)" d="M579 691 L616 662 L621 633 L622 472 L616 384 L600 288 L563 185 L529 124 L460 43 L397 -4"/>
+              <path clip-path="url(#k9)" d="M655 656 L667 670 L786 705 L807 699 L833 673 L830 431 L836 122 L831 73 L811 39 L782 46 L693 92"/>
+              <path clip-path="url(#k10)" d="M653 484 L658 495 L674 503 L724 510 L759 502"/>
+              <path clip-path="url(#k11)" d="M634 332 L649 343 L680 348 L725 351 L757 343"/>
+            </g>
+          </svg>
+          <figcaption><span lang="ja">朝</span> means morning. <span class="count">12 strokes.</span></figcaption>
+        </figure>
+      </div>
+    </section>
 
-    <footer class="site-footer">
-      <p>Built with HTML, CSS, JavaScript, and AI-assisted iteration.</p>
-      <a href="#top" data-scroll-top>Back to top</a>
-    </footer>
+    <section class="film kanji" aria-label="Kanji Reviewer, in use">
+      <figure class="clip swap">
+        <video muted loop playsinline controls preload="none" poster="video/kanji-write-wide.webp" data-tall="video/kanji-write-tall.webp" aria-label="writing the kanji for morning by hand in Kanji Reviewer">
+          <source media="(max-width: 700px)" src="video/kanji-write-tall.mp4" type="video/mp4">
+          <source src="video/kanji-write-wide.mp4" type="video/mp4">
+        </video>
+      </figure>
+      <div class="words">
+        <h3>Write it, flip it, type it, match it</h3>
+        <div>
+          <p>1,125 words and 577 kanji, with handwriting practice, flashcards, quizzes, typing, a matching game and spaced repetition. Progress stays in your browser, so there is nothing to sign up for.</p>
+          <p class="go"><a href="projects/kanji-master.html">How I made it</a><a href="https://vallaguitao.github.io/Kanji-Reviewer/">Try Kanji Reviewer</a></p>
+        </div>
+      </div>
+    </section>
 
-    <script src="script.js"></script>
-  </body>
+    <section class="lesson" id="reviewers">
+      <div class="stage">
+        <div class="told">
+          <h2>My Japanese Reviewers</h2>
+          <p class="line">Then I started teaching.</p>
+          <p>My students were complete beginners taking tests on pen and paper. I built them somewhere to practise in between. This is the first sentence they learn.</p>
+        </div>
+        <div class="sentence" lang="ja">
+          <div class="topic"><b>わたし</b><span lang="en">who it’s about</span></div>
+          <div class="mark"><b>は</b><span lang="en">marks the topic</span></div>
+          <div class="noun"><b>ヴァル</b><span lang="en">what to say about it</span></div>
+          <div class="end"><b>です。</b><span lang="en">ends it politely</span></div>
+        </div>
+        <p class="meaning">I am Val.</p>
+      </div>
+    </section>
+
+    <section class="film mjr" aria-label="My Japanese Reviewers, in use">
+      <div class="pair">
+        <figure class="clip desk">
+          <video muted loop playsinline controls preload="none" poster="video/mjr-home-wide.webp" aria-label="taking a sentence apart on the My Japanese Reviewers homepage">
+            <source src="video/mjr-home-wide.mp4" type="video/mp4">
+          </video>
+        </figure>
+        <figure class="clip tall">
+          <video muted loop playsinline controls preload="none" poster="video/mjr-checkpoint-tall.webp" aria-label="answering a checkpoint test on a phone">
+            <source src="video/mjr-checkpoint-tall.mp4" type="video/mp4">
+          </video>
+        </figure>
+      </div>
+      <div class="words">
+        <h3>It began as a class tool. Now anyone can use it.</h3>
+        <div>
+          <p>293 grammar lessons with audio, 16 checkpoint tests and a timed JFT-Basic mock test. All 144 lessons for JLPT N5 are free, with no sign-in. The rest opens for ₱149 for 30 days, paid once by GCash, Maya or InstaPay.</p>
+          <p class="go"><a href="projects/my-japanese-reviewers.html">How I made it</a><a href="https://myjapanesereviewers.com/">Visit myjapanesereviewers.com</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <h2>Good morning. I’m&nbsp;Val.</h2>
+      <div class="bio">
+        <p>I studied computer engineering at Pamantasan ng Lungsod ng Maynila and graduated cum laude in 2024. What I do best is come up with the idea and work out how the pieces connect.</p>
+        <p>From November 2025 to May 2026 I taught Japanese to complete beginners, online in groups of three and in class with groups of ten, up to JLPT N4 level. I passed JFT-Basic A2 in 2025 and I’m now studying for N3.</p>
+      </div>
+
+      <div class="honest">
+        <h2>I write my code with AI. The&nbsp;ideas are mine.</h2>
+        <p>I decide what to build, who it’s for, how it looks and how the parts work together. AI writes most of the code under my direction. Then I try it in the browser, on a computer and on a phone, and change what doesn’t work.</p>
+        <p>I work with Figma, HTML, CSS, JavaScript, Supabase, Cloudflare and GitHub, and I used WordPress and Microsoft Power Apps during my internship at A. Magsaysay.</p>
+      </div>
+
+      <div class="papers">
+        <h2>Certificates</h2>
+        <ul>
+          <li><a href="https://www.coursera.org/account/accomplishments/professional-cert/certificate/JULGHLP39F3H">Microsoft UX Design</a><span>Microsoft, 2025</span></li>
+          <li><a href="https://www.coursera.org/account/accomplishments/professional-cert/certificate/EBRF670JON87">Google UX Design</a><span>Google, 2025</span></li>
+          <li><a href="https://www.coursera.org/account/accomplishments/specialization/certificate/IKNG2TDJATPS">Google Prompting Essentials</a><span>Google, 2025</span></li>
+          <li><a href="https://www.coursera.org/account/accomplishments/specialization/certificate/XOSHU4FNLZ83">Google AI Essentials</a><span>Google, 2025</span></li>
+          <li>JFT-Basic A2<span>Japan Foundation, 2025</span></li>
+          <li>Specified Skilled Worker (i), food service<span>OTAFF, 2025</span></li>
+          <li>Food and Beverage Services NC II<span>TESDA, 2025</span></li>
+          <li><a href="https://www.udemy.com/certificate/UC-27194453-6e20-4fc9-a572-d59c1a30fbda/">Figma design course</a><span>Udemy, 2024</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2>Who should I build for next?</h2>
+      <p class="mail"><a href="mailto:vallaguitao123@gmail.com">vallaguitao123@gmail.com</a></p>
+      <div class="doors">
+        <div>
+          <h3>If you’re hiring</h3>
+          <p>I’m looking for web design, UI/UX and <span class="nb">front-end</span> work, in the Philippines or remote.</p>
+          <p class="go"><a href="resume.pdf">Resume (PDF)</a><a href="https://www.linkedin.com/in/gyrhyk-val-laguitao-412800298/">LinkedIn</a></p>
+        </div>
+        <div lang="ja">
+          <h3>日本の企業の方へ</h3>
+          <p>日本で働くことを目標にしています。<span class="nb">JFT-Basic</span> A2と、外食業の特定技能1号評価試験に合格しました。現在はJLPT N3に向けて勉強中です。お気軽にご連絡ください。</p>
+          <p class="go"><a href="mailto:vallaguitao123@gmail.com">メールを送る</a></p>
+        </div>
+        <div>
+          <h3>If you need a website</h3>
+          <p>Tell me about the people who will use it. We can start from there.</p>
+          <p class="go"><a href="mailto:vallaguitao123@gmail.com?subject=A%20website%20for%20">Write to me</a><a href="https://github.com/Vallaguitao">GitHub</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="morning">
+    <div class="street" aria-hidden="true">
+      <img class="back" src="images/scene/morning-back.webp" alt="" width="2400" height="1350" loading="lazy">
+      <img class="fore" src="images/scene/morning-front.webp" alt="" width="2400" height="1350" loading="lazy">
+    </div>
+    <p>8:00 AM. The bar is closed.<br>My inbox is open.</p>
+  </footer>
+
+  <details class="clock">
+    <summary>
+      <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17"/><path class="hour" d="M20 20V11"/><path class="minute" d="M20 20V6.5"/></svg>
+      <span class="now">7:00 PM</span><span class="sr">, open the menu</span>
+    </summary>
+    <nav aria-label="Jump to a time">
+      <a href="#top"><span>7 PM</span>Start</a>
+      <a href="#bar"><span>11 PM</span>Bar 8 AM</a>
+      <a href="#kanji"><span>5 AM</span>Kanji Reviewer</a>
+      <a href="#reviewers"><span>8 AM</span>My Japanese Reviewers</a>
+      <a href="#about"><span></span>About me</a>
+      <a href="#contact"><span></span>Contact</a>
+    </nav>
+  </details>
+</body>
 </html>

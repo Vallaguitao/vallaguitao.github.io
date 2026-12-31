@@ -1,135 +1,115 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta
-      name="description"
-      content="Case study for Kanji Master, an AI-assisted Japanese vocabulary trainer with routing, progress tracking, and spaced repetition."
-    >
-    <title>Kanji Master | Val Laguitao</title>
-    <link rel="stylesheet" href="../styles.css">
-  </head>
-  <body>
-    <header class="site-header" data-elevate>
-      <a class="brand" href="../index.html" aria-label="Val Laguitao home">
-        <span class="brand-mark">VG</span>
-        <span>Val Laguitao</span>
-      </a>
-      <nav class="site-nav" aria-label="Primary navigation">
-        <a href="../index.html#projects">Projects</a>
-        <a href="../index.html#process">Process</a>
-        <a href="../index.html#skills">Skills</a>
-        <a href="../index.html#contact">Contact</a>
-      </nav>
-    </header>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kanji Reviewer | Val Laguitao</title>
+  <meta name="description" content="How I designed and built Kanji Reviewer, a free kanji and vocabulary trainer that runs in the browser.">
+  <link rel="canonical" href="https://vallaguitao.github.io/projects/kanji-master.html">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://vallaguitao.github.io/projects/kanji-master.html">
+  <meta property="og:title" content="Kanji Reviewer, by Val Laguitao">
+  <meta property="og:description" content="How I designed and built Kanji Reviewer, a free kanji and vocabulary trainer that runs in the browser.">
+  <meta property="og:image" content="https://vallaguitao.github.io/images/share-kanji.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#ecebe3">
+  <link rel="icon" href="../images/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="../fonts/shippori-mincho-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../clips.js" defer></script>
+</head>
+<body class="case kanji">
+  <a class="skip" href="#main">Skip to the project</a>
+  <header class="case-top">
+    <a href="../index.html">Val Laguitao</a>
+    <a href="../index.html#kanji">Back to the story</a>
+  </header>
 
-    <main>
-      <section class="case-hero case-hero-dark" aria-labelledby="case-title">
-        <div class="case-hero-copy">
-          <a class="back-link" href="../index.html#projects">Back to projects</a>
-          <p class="eyebrow">Project 02 / Vocabulary trainer</p>
-          <h1 id="case-title">漢 漢字マスター - Kanji Reviewer</h1>
-          <p>
-            A full kanji and vocabulary trainer with multiple study modes, progress persistence,
-            and spaced repetition in a static single-page application.
-          </p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="https://vallaguitao.github.io/N5-Vocabulary/" target="_blank" rel="noopener">Live demo</a>
-            <a class="button button-secondary" href="https://github.com/Vallaguitao/N5-Vocabulary" target="_blank" rel="noopener">Source code</a>
-          </div>
-        </div>
-        <figure class="case-hero-media">
-          <img
-            src="../images/optimized/kanji-master-dashboard.webp"
-            alt="Kanji Master dashboard with progress stats and study modes"
-            decoding="async"
-          >
-        </figure>
-      </section>
+  <main id="main">
+    <section class="lead">
+      <h1>Kanji Reviewer</h1>
+      <p>A free kanji and vocabulary trainer that runs entirely in the browser.</p>
+      <p class="go"><a href="https://vallaguitao.github.io/Kanji-Reviewer/">Try Kanji Reviewer</a><a href="https://github.com/Vallaguitao/Kanji-Reviewer">See the code</a></p>
+      <dl>
+        <div><dt>For</dt><dd>Me, and anyone starting Japanese</dd></div>
+        <div><dt>My part</dt><dd>Idea, design and direction. The code is written with AI</dd></div>
+        <div><dt>Built with</dt><dd>HTML, CSS, JavaScript and Hanzi Writer for the strokes</dd></div>
+        <div><dt>Hosted on</dt><dd>GitHub Pages</dd></div>
+      </dl>
+    </section>
 
-      <section class="case-summary" aria-label="Project summary">
+    <figure class="clip wide swap">
+        <video muted loop playsinline controls preload="none" poster="../video/kanji-write-wide.webp" data-tall="../video/kanji-write-tall.webp" aria-label="writing the kanji for morning by hand in Kanji Reviewer">
+          <source media="(max-width: 700px)" src="../video/kanji-write-tall.mp4" type="video/mp4">
+          <source src="../video/kanji-write-wide.mp4" type="video/mp4">
+        </video>
+      </figure>
+
+    <section class="who">
+      <h2>Who it’s for</h2>
+      <div>
+        <p>Kanji was the wall I kept hitting. A grammar point can click once. Kanji needs its meaning, its reading, recognition and recall, over and over.</p>
+        <p>One kind of practice was not enough, so I built several around the same words.</p>
+      </div>
+    </section>
+
+    <section class="choices">
+      <h2>What I decided</h2>
+      <article class="choice">
         <div>
-          <span class="summary-label">Role</span>
-          <strong>AI-assisted frontend builder</strong>
+          <h3>Write it by hand</h3>
+          <p>Trace mode shows the outline and accepts a stroke only when it goes the right way. Then the outline disappears, and you write the character from memory. There are 577 kanji to practise.</p>
+        </div>
+        <img src="../images/shots/kanji-grid.webp" alt="The kanji study screen with a grid of kanji about numbers and time" width="1920" height="1200" loading="lazy">
+      </article>
+      <article class="choice">
+        <div>
+          <h3>Several ways into the same word</h3>
+          <p>Flashcards, multiple choice, typing, matching and spaced repetition all use one list of 1,125 words, and they all add to the same progress.</p>
+        </div>
+        <figure class="clip ">
+        <video muted loop playsinline controls preload="none" poster="../video/kanji-cards-wide.webp" aria-label="flipping flashcards, then playing the matching game">
+          <source src="../video/kanji-cards-wide.mp4" type="video/mp4">
+        </video>
+      </figure>
+      </article>
+      <article class="choice">
+        <div>
+          <h3>Ink and paper</h3>
+          <p>The look comes from ink painting: paper-coloured cards, drifting mist and a menu bar shaped like a scroll. The dark theme keeps the same idea for studying at night.</p>
+        </div>
+        <img src="../images/shots/kanji-dark.webp" alt="The kanji study screen in its dark green theme" width="1920" height="1200" loading="lazy">
+      </article>
+      <div class="notes">
+        <div>
+          <h3>Nothing to sign up for</h3>
+          <p>Progress is saved in your browser, so it needs no account and no server. The trade-off is that it stays on one device.</p>
         </div>
         <div>
-          <span class="summary-label">Stack</span>
-          <strong>HTML, CSS, JavaScript</strong>
+          <h3>It feels like an app</h3>
+          <p>Each screen opens at once, without loading a new page, and the back button still works.</p>
         </div>
-        <div>
-          <span class="summary-label">Focus</span>
-          <strong>SPA routing, review modes, persistent progress</strong>
-        </div>
-      </section>
+      </div>
+    </section>
 
-      <section class="case-content">
-        <article class="case-block">
-          <p class="section-kicker">Problem</p>
-          <h2>Kanji needed repetition, variety, and timing.</h2>
-          <p>
-            Kanji was the wall I kept hitting. Unlike a single grammar point, kanji requires repeated
-            exposure across meaning, reading, recognition, typing, and recall. One study mode was not
-            enough, so I built a tool that lets me practice from multiple angles.
-          </p>
-        </article>
+    <section class="phones">
+      <h2>On a phone</h2>
+      <ul>
+        <li><img src="../images/shots/kanji-phone-write.webp" alt="The writing screen for the kanji 朝 on a phone" width="720" height="1558" loading="lazy"></li>
+        <li><figure class="clip tall">
+          <video muted loop playsinline controls preload="none" poster="../video/kanji-write-tall.webp" aria-label="writing a kanji with a finger">
+            <source src="../video/kanji-write-tall.mp4" type="video/mp4">
+          </video>
+        </figure></li>
+      </ul>
+    </section>
+  </main>
 
-        <article class="case-block">
-          <p class="section-kicker">Solution</p>
-          <h2>Eight practice modes inside one browser app.</h2>
-          <p>
-            The app includes flashcards, multiple-choice quizzes, typing exercises, matching games,
-            a dedicated kanji mode, category browsing, a personal dashboard, and spaced repetition.
-            It supports a large vocabulary set and gives me different paths into the same learning goal.
-          </p>
-        </article>
-
-        <article class="case-block">
-          <p class="section-kicker">Technical decisions</p>
-          <h2>A native-feeling app built without a framework.</h2>
-          <ul class="case-list">
-            <li>Used hash-based routing so sections such as flashcards, quiz, typing, matching, kanji, and SRS load without full refreshes.</li>
-            <li>Persisted progress with browser storage so review stats carry across sessions.</li>
-            <li>Designed study modes as reusable interaction patterns around the same vocabulary data.</li>
-          </ul>
-        </article>
-
-        <article class="case-block">
-          <p class="section-kicker">AI-assisted workflow</p>
-          <h2>AI made the scope possible while I kept the learning model coherent.</h2>
-          <p>
-            I used AI to help scaffold interaction patterns, debug JavaScript state, and iterate on UI
-            sections. The decision-making stayed anchored in how I actually study: short review loops,
-            immediate feedback, and repeated exposure to words I am likely to forget.
-          </p>
-        </article>
-      </section>
-
-      <section class="section gallery-section" aria-labelledby="gallery-title">
-        <div class="section-heading">
-          <p class="section-kicker">Screens</p>
-          <h2 id="gallery-title">Multiple practice modes for the same vocabulary set.</h2>
-        </div>
-        <div class="image-gallery">
-          <img src="../images/optimized/kanji-master-flashcards.webp" alt="Kanji Master flashcard practice screen" loading="lazy" decoding="async">
-          <img src="../images/optimized/kanji-master-quiz.webp" alt="Kanji Master multiple-choice quiz screen" loading="lazy" decoding="async">
-          <img src="../images/optimized/kanji-master-typing.webp" alt="Kanji Master typing practice screen" loading="lazy" decoding="async">
-          <img src="../images/optimized/kanji-master-kanji-study.webp" alt="Kanji Master individual kanji study screen" loading="lazy" decoding="async">
-          <img src="../images/optimized/kanji-master-browse.webp" alt="Kanji Master category browser screen" loading="lazy" decoding="async">
-        </div>
-      </section>
-
-      <nav class="case-next" aria-label="Project navigation">
-        <a href="my-japanese-reviewers.html">Previous: My Japanese Reviewers</a>
-        <a href="bar-8am.html">Next: Bar 8 AM</a>
-      </nav>
-    </main>
-
-    <footer class="site-footer">
-      <p>Built with HTML, CSS, JavaScript, and AI-assisted iteration.</p>
-      <a href="../index.html#contact">Contact</a>
-    </footer>
-
-    <script src="../script.js"></script>
-  </body>
+  <footer class="onward">
+    <a href="my-japanese-reviewers.html">Next: My Japanese Reviewers</a>
+    <a href="mailto:vallaguitao123@gmail.com">vallaguitao123@gmail.com</a>
+  </footer>
+</body>
 </html>
