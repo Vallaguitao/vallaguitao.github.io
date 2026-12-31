@@ -21,6 +21,7 @@ Plain HTML, CSS and JavaScript. No framework, no build step. GitHub Pages serves
 | `video/` | Recordings of the live sites, each with a still picture for before it plays |
 | `fonts/` | Font files and licences |
 | `resume.pdf` | Linked from the menu and the contact section. Keep this file name when replacing it |
+| `resume.html` | The page `resume.pdf` is printed from. Edit it, then print to PDF from Chrome |
 
 ## Good to know
 
