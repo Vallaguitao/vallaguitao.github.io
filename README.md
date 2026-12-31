@@ -16,6 +16,7 @@ Plain HTML, CSS and JavaScript. No framework, no build step. GitHub Pages serves
 | `projects/` | The three case studies |
 | `images/scene/` | Drawings of the street and the hills |
 | `images/pour/` | The cocktail as single pictures: 96 for wide screens, 60 for phones |
+| `images/val.webp` | The photo in the About section |
 | `images/shots/` | Screenshots used in the case studies |
 | `video/` | Recordings of the live sites, each with a still picture for before it plays |
 | `fonts/` | Font files and licences |

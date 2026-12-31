@@ -82,8 +82,12 @@
 
 .about, .contact { padding: clamp(5rem, 15vh, 10rem) var(--gutter) 0; }
 .about h2, .contact h2 { font-size: clamp(2.3rem, 5vw, 4.6rem); }
-.bio { columns: 2; column-gap: clamp(2rem, 6vw, 6rem); margin-top: clamp(1.6rem, 4vh, 2.6rem); font-size: clamp(1.1rem, 1.35vw, 1.25rem); }
-.bio p { break-inside: avoid; max-width: 34em; }
+.me { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); grid-template-rows: 1fr auto auto 1fr; column-gap: clamp(2rem, 6vw, 6rem); }
+.me h2 { grid-area: 2 / 2; }
+.me img { grid-area: 1 / 1 / -1; display: block; width: 100%; max-width: 30rem; height: auto; border-radius: 6px; }
+.bio { grid-area: 3 / 2; margin-top: clamp(1.4rem, 3.6vh, 2.2rem); font-size: clamp(1.1rem, 1.35vw, 1.25rem); }
+.bio p { max-width: 34em; }
+.bio p + p { margin-top: 1rem; }
 .honest { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 1.2rem clamp(2rem, 6vw, 6rem); margin: clamp(4rem, 12vh, 8rem) calc(var(--gutter) * -1); padding: clamp(3rem, 9vh, 6rem) var(--gutter); background: #1b2440; color: #fbf4e8; }
 .honest h2 { grid-row: span 2; font-size: clamp(1.9rem, 3.5vw, 3.1rem); }
 .honest p { max-width: 36em; }
@@ -143,8 +147,9 @@
   .hello p { text-shadow: 0 0 6px #14122a, 0 0 14px #14122a; }
   .words, .ink .stage, .honest { grid-template-columns: minmax(0, 1fr); }
   .honest h2 { grid-row: auto; }
-  .bio, .papers ul { columns: 1; }
-  .bio p + p { margin-top: 1rem; }
+  .me { display: block; }
+  .me img { max-width: none; margin-top: 1.6rem; }
+  .papers ul { columns: 1; }
   .film.mjr .desk { display: none; }
   .pair { padding: 0; }
   .pair .tall { position: relative; bottom: auto; width: min(100%, 330px); margin-inline: auto; }
