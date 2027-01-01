@@ -309,7 +309,7 @@
   addEventListener('scroll', wake, { passive: true });
   addEventListener('resize', () => { if (root.clientWidth !== width || matchMedia('(pointer: fine)').matches) measure(); else wake(); });
   addEventListener('load', measure);
-  document.fonts?.ready.then(measure);
+  void document.fonts?.ready.then(measure);
   measure();
   // Arriving on a link such as #kanji: the scenes have their full height only now.
   if (location.hash.length > 1) document.getElementById(location.hash.slice(1))?.scrollIntoView();
